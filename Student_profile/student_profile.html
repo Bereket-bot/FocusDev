@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>Student Profile - FOCUS Care</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+    <link href="student_profile.css" rel="stylesheet">
+</head>
+<body>
+  <aside>
+    <div class="brand">
+        <div class="logo-circle">F</div>
+        <div>
+            <h1>FOCUS Care</h1>
+            <p>Fellowship Management</p>
+        </div>
+    </div>
+    <button class="new-student-btn"><span class="material-symbols-outlined">add</span> New Student</button>
+    <nav>
+        <a href="#"><span class="material-symbols-outlined">dashboard</span> Dashboard</a>
+        <a href="#" class="active"><span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">group</span> Students</a>
+        <a href="#"><span class="material-symbols-outlined">calendar_month</span> Events</a>
+        <a href="#"><span class="material-symbols-outlined">assignment_turned_in</span> Follow-Up</a>
+        <a href="#"><span class="material-symbols-outlined">diversity_3</span> Family Groups</a>
+    </nav>
+    <div class="sidebar-bottom">
+        <a ><span class="material-symbols-outlined">settings</span> Settings</a><br>
+        <a ><span class="material-symbols-outlined">help</span> Help</a>
+    </div>
+</aside>
+
+<div class="wrapper">
+    <header>
+        <div class="search-container">
+            <span class="material-symbols-outlined" style="color:#94a3b8; font-size: 20px;">search</span>
+            <input type="text" placeholder="Search...">
+        </div>
+        <div style="display:flex; gap:24px; align-items:center;">
+            <span class="material-symbols-outlined" style="color:#64748b; cursor:pointer;">notifications</span>
+            <span class="material-symbols-outlined" style="color:#64748b; cursor:pointer;">help</span>
+            <img  src="image.jpg" style="width:32px; height:32px; border-radius:50%; border:1px solid #e2e8f0;">
+        </div>
+    </header>
+
+    <main class="main-content">
+        <div class="breadcrumb">
+            Students <span class="material-symbols-outlined" style="font-size:14px; vertical-align:middle;">chevron_right</span> <span>Sarah Jenkins</span>
+        </div>
+
+      
+
+        <div class="grid-container">
+            <!-- Profile Column -->
+            <div class="card profile-card">
+                <div class="profile-header">
+                    <img src="image.jpg" alt="Sarah Jenkins">
+                    <div class="online-indicator"></div>
+                </div>
+                <h2 style="font-size:22px; font-weight:700;">Sarah Jenkins</h2>
+                <p style="color:var(--sidebar-text); font-size:14px; margin-top:4px;">Computer Science, Junior</p>
+                <div class="follow-up-tag"><span class="material-symbols-outlined" style="font-size:16px;">priority_high</span> Needs Follow-up</div>
+                
+                <div class="profile-footer">
+                    <div class="detail-row"><span class="material-symbols-outlined">mail</span> s.jenkins@university.edu</div>
+                    <div class="detail-row"><span class="material-symbols-outlined">phone_iphone</span> (555) 123-4567</div>
+                    <div class="detail-row"><span class="material-symbols-outlined">cake</span> March 12, 2003</div>
+                </div>
+            </div>
+
+            <!-- Dashboard Content -->
+            <div>
+                <div class="top-info-bar">
+                    <div class="info-cell">
+                        <p class="label">Assigned Family Group</p>
+                        <div class="value"><span class="material-symbols-outlined" style="color:var(--primary-blue); font-size:18px;">home</span> North Campus Group</div>
+                     </div>
+                    <div class="info-cell">
+                        <p class="label">Ministry Team</p>
+                        <div class="value"><span class="material-symbols-outlined" style="color:#f59e0b; font-size:18px;">music_note</span> Worship Team</div>
+                    </div>
+                    <div class="info-cell">
+                        <p class="label">Discipleship Mentor</p>
+                        <div class="value"><img src="image.jpg" style="width:20px; height:20px; border-radius:50%;"> David Chen</div>
+                    </div>
+                </div>
+
+                <div class="stats-grid">
+                    <div class="card stat-card">
+                        <p class="label">Attendance Rate</p>
+                        <h3>85% <span class="trend">↗ +5%</span></h3>
+                    </div>
+                    <div class="card stat-card">
+                        <p class="label">Small Group</p>
+                        <h3 style="font-size:22px;">Consistent</h3>
+                    </div>
+                    <div class="card stat-card">
+                        <p class="label">Last Contact</p>
+                        <h3 style="font-size:22px;">12 days ago</h3>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="participation-header">
+                        <h4 style="font-weight:700;">Recent Participation</h4>
+                        <a href="#" class="view-all">View All</a>
+                    </div>
+                    <div class="box-row">
+                        <div class="box p-low"></div><div class="box p-med"></div><div class="box p-high"></div><div class="box p-med"></div>
+                        <div class="box p-none"></div><div class="box p-high"></div><div class="box p-med"></div><div class="box p-excused"></div>
+                        <div class="box p-high"></div><div class="box p-high"></div>
+                    </div>
+                    <div class="legend">
+                        <div style="display:flex; align-items:center; gap:6px;"><div style="width:10px; height:10px; border-radius:50%; background:#22c55e;"></div> Present</div>
+                        <div style="display:flex; align-items:center; gap:6px;"><div style="width:10px; height:10px; border-radius:50%; background:#fee2e2;"></div> Excused</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Timeline Section -->
+        <div class="card timeline-section">
+            <div style="display:flex; justify-content:space-between; align-items:center;">
+                <h3 style="font-weight:700;">Follow-up Notes & Interactions</h3>
+                <button class="btn-secondary" style="border:1px solid #e2e8f0; background: white;"><span class="material-symbols-outlined" style="font-size:18px;">add_notes</span> Add Note</button>
+            </div>
+
+            <div class="timeline-container">
+                <!-- Entry 1 -->
+                <div class="timeline-item right">
+                    <div class="timeline-marker"><span class="material-symbols-outlined" style="font-size:16px;">local_cafe</span></div>
+                    <div class="timeline-bubble">
+                        <div class="bubble-header">
+                            <h4>Coffee Meetup</h4>
+                            <span class="date">OCT 12</span>
+                        </div>
+                        <p class="bubble-body">Met at the student union. Sarah is enjoying her new classes but feeling a bit overwhelmed with midterms approaching. Promised to follow up with some study resources.</p>
+                        <div style="margin-top:12px; font-size:11px; color:var(--sidebar-text); font-weight:700; display:flex; align-items:center; gap:4px;">
+                            <span class="material-symbols-outlined" style="font-size:14px;">person</span> BY DAVID CHEN
+                        </div>
+                    </div>
+                </div>
+: <!-- Entry 2 -->
+                <div class="timeline-item left">
+                    <div class="timeline-marker"><span class="material-symbols-outlined" style="font-size:16px;">diversity_1</span></div>
+                    <div class="timeline-bubble">
+                        <div class="bubble-header">
+                            <h4>Joined Worship Team</h4>
+                            <span class="date">SEP 28</span>
+                        </div>
+                        <p class="bubble-body">Officially joined the rotation for Friday night worship. Plays acoustic guitar.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+</div>
+
+</body>
+</html>

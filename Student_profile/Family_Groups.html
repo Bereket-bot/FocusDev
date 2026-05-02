@@ -1,0 +1,197 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FOCUS Care - Family Groups</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet">
+    <link rel="stylesheet" href="Family_Group.css">
+</head>
+<body>
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+        <div class="sidebar-header">
+            <div class="logo-box">F</div>
+            <div class="brand-text">
+                <div class="brand-name">FOCUS Care</div>
+                <div class="brand-sub">Fellowship Management</div>
+            </div>
+        </div>
+
+        <button class="btn-new-student">
+            <span class="material-symbols-outlined">add</span> New Student
+        </button>
+
+        <nav class="side-nav">
+            <a href="#" class="nav-item">
+                <span class="material-symbols-outlined">dashboard</span> Dashboard
+            </a>
+            <a href="#" class="nav-item">
+                <span class="material-symbols-outlined">group</span> Students
+            </a>
+            <a href="#" class="nav-item">
+                <span class="material-symbols-outlined">calendar_month</span> Events
+            </a>
+            <!-- THIS SECTION WAS MISSING -->
+            <a href="#" class="nav-item">
+                <span class="material-symbols-outlined">assignment_turned_in</span> Follow-Up
+            </a>
+            <a href="#" class="nav-item active">
+                <span class="material-symbols-outlined">diversity_3</span> Family Groups
+            </a>
+        </nav>
+
+        <div class="sidebar-footer">
+            <a href="#" class="nav-item"><span class="material-symbols-outlined">settings</span> Settings</a>
+            <a href="#" class="nav-item"><span class="material-symbols-outlined">help</span> Help</a>
+        </div>
+    </aside>
+
+    <!-- Top Bar -->
+    <header class="top-header">
+        <div class="search-bar">
+            <span class="material-symbols-outlined">search</span>
+            <input type="text" placeholder="Search...">
+        </div>
+        <div class="header-right">
+            <span class="material-symbols-outlined icon-btn">notifications</span>
+            <span class="material-symbols-outlined icon-btn">help</span>
+            <div class="user-avatar">
+                <img src="image.jpg" alt="Admin">
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <div class="content-wrap">
+            <section class="page-intro">
+                <div>
+                    <h1>Family Groups</h1>
+                    <p>Overview of student communities and their leadership structures.</p>
+                </div>
+                <div class="page-actions">
+                    <button class="btn-filter"><span class="material-symbols-outlined">filter_list</span> Filter</button>
+                    <button class="btn-primary"><span class="material-symbols-outlined">add</span> New Group</button>
+                </div>
+            </section>
+
+            <div class="card-grid">
+                <!-- Group Card -->
+                <div class="group-card">
+                    <div class="card-header">
+                        <div class="card-title-row">
+                            <div class="title-wrap">
+                                <h2>The Vine</h2>
+                                <span class="badge active">Active</span>
+                            </div>
+                            <span class="material-symbols-outlined">more_vert</span>
+                        </div>
+                        <p style="font-size: 14px; color: var(--text-muted); margin-top:4px;">Meets Thursdays • 18 Members</p>
+                    </div>
+                    <div class="card-body">
+                        <h4 class="section-label">LEADERSHIP</h4>
+                        <div class="leaders-flex">
+                            <div class="leader-pill main">
+                                <img  src="image.jpg" class="avatar">
+                                <div><strong>David Chen</strong><p style="font-size: 10px;">Dad</p></div>
+                            </div>
+                            <div class="leader-pill main">
+                                <img  src="image.jpg" class="avatar">
+                                <div><strong>Sarah Chen</strong><p style="font-size: 10px;">Mom</p></div>
+                            </div>
+                        </div>
+                        <div class="engagement-box">
+                            <div style="display:flex; justify-content:space-between; font-size:13px; font-weight:600;">
+                                <span>Monthly Engagement</span>
+                                <span style="color:var(--primary);">85% Attendance</span>
+                            </div>
+                            <div class="engagement-graph"></div>
+                        </div>
+                        <div class="members-preview">
+                            <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:12px;">
+                                <h4 class="section-label" style="margin-bottom:0;">MEMBERS PREVIEW</h4>
+                                <a href="#" style="font-size:11px; font-weight:700; color:var(--primary); text-decoration:none;">View All</a>
+                            </div>
+                            <div class="member-row">
+                                <div class="member-info">
+                                    <div class="initials">AJ</div>
+                                    <span>Alex Johnson</span>
+                                </div>
+                                <span style="font-size:11px; color:var(--text-muted); background:#edf2f7; padding:3px 8px; border-radius:6px;">Sophomore</span>
+                            </div>
+                            <div class="member-row">
+                                <div class="member-info">
+                                    <img  src="image.jpg" style="width:30px; height:30px; border-radius:50%;">
+                                    <span>Emma Williams</span>
+                                </div>
+                                <span class="tag-status">Needs Follow-up</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                  <div class="group-card">
+                    <div class="card-header">
+                        <div class="card-title-row">
+                            <div class="title-wrap">
+                                <h2>The Vine</h2>
+                                <span class="badge active">Active</span>
+                            </div>
+                            <span class="material-symbols-outlined">more_vert</span>
+                        </div>
+                        <p style="font-size: 14px; color: var(--text-muted); margin-top:4px;">Meets Thursdays • 18 Members</p>
+                    </div>
+                    <div class="card-body">
+                        <h4 class="section-label">LEADERSHIP</h4>
+                        <div class="leaders-flex">
+                            <div class="leader-pill main">
+                                <img  src="image.jpg" class="avatar">
+                                <div><strong>David Chen</strong><p style="font-size: 10px;">Dad</p></div>
+                            </div>
+                            <div class="leader-pill main">
+                                <img  src="image.jpg" class="avatar">
+                                <div><strong>Sarah Chen</strong><p style="font-size: 10px;">Mom</p></div>
+                            </div>
+                        </div>
+                        <div class="engagement-box">
+                            <div style="display:flex; justify-content:space-between; font-size:13px; font-weight:600;">
+                                <span>Monthly Engagement</span>
+                                <span style="color:var(--primary);">85% Attendance</span>
+                            </div>
+                            <div class="engagement-graph"></div>
+                        </div>
+                        <div class="members-preview">
+                            <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:12px;">
+                                <h4 class="section-label" style="margin-bottom:0;">MEMBERS PREVIEW</h4>
+                                <a href="#" style="font-size:11px; font-weight:700; color:var(--primary); text-decoration:none;">View All</a>
+                            </div>
+                            <div class="member-row">
+                                <div class="member-info">
+                                    <div class="initials">AJ</div>
+                                    <span>Alex Johnson</span>
+                                </div>
+                                <span style="font-size:11px; color:var(--text-muted); background:#edf2f7; padding:3px 8px; border-radius:6px;">Sophomore</span>
+                            </div>
+                            <div class="member-row">
+                                <div class="member-info">
+                                    <img  src="image.jpg" style="width:30px; height:30px; border-radius:50%;">
+                                    <span>Emma Williams</span>
+                                </div>
+                                <span class="tag-status">Needs Follow-up</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Spacing card for scroll demo -->
+                <!-- <div class="group-card" style="height: 400px; display: flex; align-items: center; justify-content: center; border: 2px dashed #cbd5e0; background: transparent;">
+                    <p>Scroll down to see fixed bars in action</p>
+                </div> -->
+            </div>
+            <div style="height: 600px;"></div>
+        </div>
+    </main>
+
+</body>
+</html>
